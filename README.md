@@ -1,5 +1,9 @@
 # Banco de Alimentos: Sistema de Asignación y Despacho (POO + SQLite + Analytics)
 
+## Vista previa del Dashboard (Power BI)
+
+![Vista previa del Dashboard en Power BI](assets/dashboard_preview.png)
+
 Sistema modular en Python diseñado para optimizar la asignación diaria de alimentos perecederos desde una bodega central hacia comedores comunitarios en Sabana Centro (Chía, Cajicá y Zipaquirá), priorizando el **impacto social** y reduciendo el desperdicio mediante lógica **FEFO** (*First Expired, First Out*).
 
 Además de automatizar el despacho, incluye un flujo de analítica que ejecuta consultas SQL sobre la base de datos y exporta automáticamente un **reporte de KPIs en Excel** con una hoja por métrica.
